@@ -37,3 +37,27 @@ article {
   background-color: #ffffff;
   padding: 15px;
 }
+
+@media (max-width: 768px) {
+
+  main {
+    flex-direction: column;
+  }
+
+  article {
+    order: 1;
+  }
+
+  .left {
+    order: 2;
+  }
+
+  .right {
+    order: 3;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: center;
+  }
+}
